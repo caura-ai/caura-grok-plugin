@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "caura": {
+      "type": "http",
+      "url": "https://caura.ai/mcp",
+      "headers": {
+        "X-Caura-Source": "grok-plugin"
+      },
+      "oauth": {
+        "clientId": "https://caura.ai/api/v1/auth/oauth/clients/grok-build.json"
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "caura-ai",
+  "version": "0.1.0",
+  "description": "Shared, governed memory for your agents: recall what your team already decided, follow its rules, and save outcomes so the next session starts informed.",
+  "author": {
+    "name": "Caura Innovation Ltd",
+    "url": "https://caura.ai"
+  },
+  "homepage": "https://caura.ai/docs/integrations/grok",
+  "repository": "https://github.com/caura-ai/caura-grok-plugin",
+  "license": "Apache-2.0",
+  "keywords": ["caura", "caura.ai", "caura memory"],
+  "skills": "./skills",
+  "commands": "./commands",
+  "mcpServers": "./.mcp.json"
+}
